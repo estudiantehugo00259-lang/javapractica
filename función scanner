@@ -1,0 +1,6 @@
+int num; 
+system.out.print ("ingrese número"); 
+num = sc.nextInt ();
+for (int i=1; i< = 20 ; i++) {
+system.out.printIn (num + "x" + i + "=" + (num*i));
+}
